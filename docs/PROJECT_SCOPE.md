@@ -6,15 +6,15 @@
 |---|---|
 | Dépôt GitHub | `https://github.com/<compte>/esilv-marketpulse-<groupe>-t<numero>` |
 | Référent | Hok Meng |
-| Date | `<JJ/MM/AAAA>` |
+| Date | `30/12/2026` |
 | Statut de validation | `<en attente / validé le ... par ...>` |
 
 | Membre | Compte GitHub | Rôle |
 |---|---|---|
-| Hok Meng | `@` | Référent, cadrage, alignement des données |
-| Eric | `@` | Structure du projet, analytics |
-| Paul | `@` | Acquisition des données, dashboard |
-| Maxence | `@` | CI, version de remise |
+| Hok Meng | `@khemhokmeng-spec ` | Référent, cadrage, alignement des données |
+| Eric | `@EriccccM` | Structure du projet, analytics |
+| Paul | `@Paul8756` | Acquisition des données, dashboard |
+| Maxence | `@Napmax` | CI, version de remise |
 
 ## Question financière et public
 
